@@ -1,6 +1,11 @@
 # LCD-SMS1340-Library-for-Arduino
 Tested with ESP32  LCD SMS1340 
 
+
+<img width="787" height="390" alt="image" src="https://github.com/user-attachments/assets/1eba86c0-0aa3-4c61-841d-9aa225c475c1" />
+
+
+
 SMS1340 with ESP32 
 ALAMAT LCD
 SEGMENT 0 = RIT , SET, 1 IF, GEN,  GRS BWH MERAH, GRS BWH MERAH, MODEL , TITIK KUNING. 
@@ -23,3 +28,5 @@ SEGMENT 32 = DIGIT 4, AM
 SEGMENT 34 = DIGIT 5, CW
 SEGMENT 36 = DIGIT 6, FM
 SEGMENT 38 = DIGIT 7, SDR
+
+
